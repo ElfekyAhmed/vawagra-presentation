@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vawagra — Logo Options Presentation</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#111;overflow:hidden}
+#stage{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#stage>section{position:absolute;left:0;top:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden}
+#stage>section:not(.on){display:none!important}
+
+video{display:block}
+#ui{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:18px;padding:14px;font:500 14px Poppins,Arial,sans-serif;color:#f5ecda;opacity:0;transition:opacity .3s}
+body:hover #ui{opacity:.9}
+#ui button{background:rgba(0,0,0,.45);color:#f5ecda;border:0;border-radius:99px;width:40px;height:40px;font-size:18px;cursor:pointer}
+#hitl,#hitr{position:fixed;top:0;bottom:70px;width:30%;cursor:pointer;z-index:2}#hitl{left:0}#hitr{right:0}
+:root{
+  --gx:96px; --gy:72px;
+  --cream:#fbf5e4; --mist:#e0ebec; --espresso:#3b271f; --honey-orange:#ee7e2e; --burnt-amber:#ac5c1c;
+  --sun-navy:#1f2f4a; --sun-yellow:#f6c343; --sun-amber:#d9822b; --sun-cream:#f5ecda;
+  --display:'Corsario VF','Corsario',Georgia,'Times New Roman',serif;
+  --sans:'Poppins',Arial,sans-serif;
+}
+section{padding:128px var(--gx);background:var(--cream);color:var(--espresso);font-family:var(--sans)}
+
+/* Cover */
+section.cover{padding:0;background:var(--burnt-amber);position:relative}
+.cover .bg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.cover .title{position:absolute;left:0;top:370px;width:1920px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;color:var(--cream)}
+.cover .line{margin:0;font-family:var(--sans);font-weight:300;font-size:44px;line-height:1.1;letter-spacing:.24em;text-transform:uppercase;color:var(--cream)}
+.cover h1{margin:0;font-family:var(--display);font-weight:500;font-size:160px;line-height:1;letter-spacing:.06em;text-transform:uppercase;color:var(--cream)}
+.cover .rise{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) 1.4s both}
+.cover .rise2{animation-delay:1.65s}
+.cover .rise3{animation-delay:1.9s}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* Option divider */
+section.divider{padding:0 var(--gx);background:var(--cream);position:relative;display:flex;flex-direction:column;justify-content:center}
+.divider .bee{position:absolute;right:-180px;top:50%;width:1260px;height:932px;margin-top:-466px;object-fit:contain;opacity:.16;transform:rotate(-12deg)}
+.divider .eyebrow{margin:0 0 28px;font-family:var(--sans);font-weight:500;font-size:28px;letter-spacing:.24em;text-transform:uppercase;color:var(--espresso)}
+.divider h2{margin:0;font-family:var(--display);font-weight:500;font-size:200px;line-height:1;color:var(--espresso)}
+.divider .sub{margin:36px 0 0;font-family:var(--sans);font-weight:300;font-size:32px;letter-spacing:.04em;color:var(--espresso)}
+.divider .bee{animation:beein 1.4s cubic-bezier(.2,.7,.2,1) both}
+.divider .txt{animation:rise 1s cubic-bezier(.2,.7,.2,1) .3s both}
+@keyframes beein{from{opacity:0;transform:rotate(-12deg) translateX(80px)}to{opacity:.16;transform:rotate(-12deg)}}
+
+/* Edge copy: one shared frame for every slide (same grid as the cover) */
+.corner{position:absolute;margin:0;width:760px;font-family:var(--sans);font-weight:400;font-size:24px;line-height:1.2;letter-spacing:.18em;text-transform:uppercase;color:var(--espresso);animation:fadein .8s ease-out .2s both}
+.corner.tl{left:var(--gx);top:var(--gy)}
+.corner.tr{right:var(--gx);top:var(--gy);text-align:right}
+.corner.bl{left:var(--gx);bottom:var(--gy)}
+.corner.tc{left:0;width:1920px;top:var(--gy);text-align:center}
+.corner.br{right:var(--gx);bottom:var(--gy);text-align:right}
+.corner.url{text-transform:none;letter-spacing:.08em}
+.cover .corner{color:var(--cream);animation-delay:2.2s}
+
+/* Sketch slide */
+section.sketch{padding:0;background:var(--cream);position:relative}
+.sketch .pic{position:absolute;left:330px;top:128px;width:1260px;height:736px;object-fit:contain;animation:fadein 1s ease-out both}
+.sketch .copy{position:absolute;left:352px;top:884px;width:1216px;margin:0;font-family:var(--sans);font-weight:300;font-size:28px;line-height:1.5;text-align:center;color:var(--espresso);animation:rise 1s cubic-bezier(.2,.7,.2,1) .4s both}
+
+/* Full-bleed video slide */
+section.film{padding:0;background:var(--cream);position:relative}
+.film .vid{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+
+/* Lockups grid */
+section.lockups{padding:0;background:var(--cream);position:relative}
+.lockups .grid{position:absolute;left:96px;top:150px;width:1728px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.lockups .tile{height:380px;background:#f6eed8;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.lockups .tile.dark{background:var(--espresso)}
+.lockups .tile img{width:420px;height:250px;object-fit:contain}
+.lockups .tile .cap{margin:0;font-family:var(--sans);font-weight:400;font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:var(--espresso)}
+.lockups .t2{animation-delay:.08s}.lockups .t3{animation-delay:.16s}.lockups .t4{animation-delay:.24s}.lockups .t5{animation-delay:.32s}.lockups .t6{animation-delay:.4s}
+
+/* Colour columns */
+section.swatches{padding:0;background:var(--cream);position:relative}
+.swatches .cols{position:absolute;left:0;top:0;width:1920px;height:1080px;display:flex}
+.swatches .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:0 40px 72px;box-sizing:border-box;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.swatches .col h3{margin:0 0 20px;font-family:var(--display);font-weight:500;font-size:56px;line-height:1.05}
+.swatches .col .v{margin:0;font-family:var(--sans);font-weight:400;font-size:24px;line-height:1.6;letter-spacing:.06em}
+.swatches .c-cream{background:var(--cream);color:var(--espresso)}
+.swatches .c-mist{background:var(--mist);color:var(--espresso);animation-delay:.08s}
+.swatches .c-orange{background:var(--honey-orange);color:var(--espresso);animation-delay:.16s}
+.swatches .c-amber{background:var(--burnt-amber);color:var(--cream);animation-delay:.24s}
+.swatches .c-espresso{background:var(--espresso);color:var(--cream);animation-delay:.32s}
+.swatches .c-cream h3,.swatches .c-mist h3,.swatches .c-orange h3,.swatches .c-cream .v,.swatches .c-mist .v,.swatches .c-orange .v{color:var(--espresso)}
+.swatches .c-amber h3,.swatches .c-espresso h3,.swatches .c-amber .v,.swatches .c-espresso .v{color:var(--cream)}
+
+/* Mockup split slide */
+section.mock{padding:0;background:var(--cream);position:relative}
+.mock .hero{position:absolute;left:0;top:0;width:960px;height:1080px;object-fit:cover;animation:fadein .9s ease-out both}
+.mock .photo{position:absolute;left:1140px;top:72px;width:600px;height:750px;object-fit:cover;animation:rise 1s cubic-bezier(.2,.7,.2,1) .2s both}
+.mock .seal{position:absolute;left:1640px;top:28px;width:230px;height:230px;object-fit:contain;animation:fadein 1s ease-out .6s both}
+.mock .jarbox{position:absolute;left:1030px;top:455px;width:410px;height:487px;transform:rotate(-6deg)}
+.mock .jar{width:410px;height:487px;object-fit:contain;filter:drop-shadow(0 24px 30px rgba(59,39,31,.28));animation:rise 1s cubic-bezier(.2,.7,.2,1) .4s both}
+.mock .txt{position:absolute;left:1056px;top:856px;width:768px;text-align:center;animation:rise 1s cubic-bezier(.2,.7,.2,1) .5s both}
+.mock .eyebrow{margin:0 0 14px;font-family:var(--sans);font-weight:500;font-size:24px;letter-spacing:.2em;text-transform:uppercase;color:var(--espresso)}
+.mock .head{margin:0 0 12px;font-family:var(--display);font-weight:500;font-size:64px;line-height:1.05;color:var(--espresso)}
+.mock .body{margin:0;font-family:var(--sans);font-weight:300;font-size:24px;line-height:1.5;color:var(--espresso)}
+
+/* Mockup 2: graded photo with cream marks */
+.mock .half{position:absolute;left:0;top:0;width:960px;height:1080px;overflow:hidden}
+.mock .half .hero{animation:none}
+.mock .mark{position:absolute;left:251px;top:449px;width:440px;height:221px;transform:rotate(-14deg)}
+.mock .mark img{width:440px;height:221px;object-fit:contain;opacity:.94;animation:fadein 1.2s ease-out .5s both}
+.mock .s1{position:absolute;left:760px;top:-70px;width:250px;height:250px;transform:rotate(18deg)}
+.mock .s2{position:absolute;left:-80px;top:890px;width:250px;height:250px;transform:rotate(-12deg)}
+.mock .s3{position:absolute;left:840px;top:560px;width:250px;height:250px;transform:rotate(24deg)}
+.mock .s1 img,.mock .s2 img,.mock .s3 img{width:250px;height:250px;object-fit:contain;opacity:.9;animation:fadein 1.2s ease-out .8s both}
+.mock .lock{position:absolute;left:171px;top:440px;width:600px;height:240px;transform:rotate(-14deg)}
+.mock .lock .lbl{position:absolute;left:0;top:30px;width:360px;white-space:nowrap;margin:0;font-family:var(--sans);font-weight:600;font-size:24px;line-height:1.2;letter-spacing:.1em;text-transform:uppercase;color:var(--cream)}
+.mock .lock .stk{position:absolute;left:330px;top:-16px;width:270px;margin:0;font-family:var(--sans);font-weight:500;font-size:24px;line-height:1.05;letter-spacing:.04em;text-transform:uppercase;text-align:right;color:var(--cream)}
+.mock .lock .lat{position:absolute;left:0;top:96px;width:600px;height:122px;object-fit:contain}
+.mock .lock .slg{position:absolute;left:0;top:240px;width:600px;margin:0;font-family:var(--display);font-style:italic;font-weight:400;font-size:44px;line-height:1.1;text-align:right;color:var(--cream)}
+.mock .lock{animation:fadein 1.2s ease-out .5s both}
+
+/* Mockup 2, right: printed page */
+.mock .half2{position:absolute;left:960px;top:0;width:960px;height:1080px;overflow:hidden;background:var(--cream)}
+.mock .half2 .ps1{position:absolute;left:700px;top:-120px;width:470px;height:470px;object-fit:contain;opacity:.95}
+.mock .half2 .ps2{position:absolute;left:-200px;top:850px;width:440px;height:440px;object-fit:contain;opacity:.95}
+.mock .half2 .logo{position:absolute;left:80px;top:96px;width:300px;height:166px;object-fit:contain;object-position:left center}
+.mock .half2 .col{position:absolute;left:100px;top:440px;width:760px;text-align:center;animation:rise 1s cubic-bezier(.2,.7,.2,1) .3s both}
+.mock .half2 h2{margin:0 0 22px;font-family:var(--display);font-weight:500;font-size:72px;line-height:1.1;color:var(--burnt-amber)}
+.mock .half2 h2.h2b{margin-top:64px}
+.mock .half2 .p{margin:0;font-family:var(--sans);font-weight:400;font-size:26px;line-height:1.5;color:var(--espresso)}
+
+/* Social profile mock */
+section.ig{padding:0;background:var(--cream);position:relative}
+.ig .av{position:absolute;left:560px;top:64px;width:170px;height:170px;border-radius:999px;border:2px solid #e2d6bf;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.ig .av img{width:150px;height:150px;object-fit:contain}
+.ig .nm{position:absolute;left:800px;top:62px;width:400px;margin:0;font-family:var(--display);font-weight:500;font-size:52px;line-height:1.1;color:var(--espresso)}
+.ig .btn{position:absolute;left:1210px;top:76px;width:170px;margin:0;padding:8px 0;border:2px solid var(--burnt-amber);border-radius:8px;font-family:var(--sans);font-size:24px;text-align:center;color:var(--espresso)}
+.ig .st{position:absolute;left:800px;top:146px;width:600px;margin:0;font-family:var(--sans);font-size:24px;color:var(--espresso)}
+.ig .bio{position:absolute;left:800px;top:192px;width:600px;margin:0;font-family:var(--sans);font-size:24px;line-height:1.3;color:var(--espresso)}
+.ig .hl{position:absolute;left:524px;top:316px;width:872px;display:flex;justify-content:space-around}
+.ig .hl .h{display:flex;flex-direction:column;align-items:center;gap:10px}
+.ig .hl .c{width:92px;height:92px;border-radius:999px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px var(--cream),0 0 0 6px #d9ccb4}
+.ig .hl .c img{width:60px;height:60px;object-fit:contain}
+.ig .hl .h p{margin:0;font-family:var(--sans);font-size:24px;color:var(--espresso)}
+.ig .rule{position:absolute;left:524px;top:470px;width:872px;height:2px;background:#d9ccb4}
+.ig .tab{position:absolute;left:524px;top:484px;width:872px;margin:0;font-family:var(--sans);font-weight:500;font-size:24px;letter-spacing:.16em;text-align:center;color:var(--espresso)}
+.ig .grid{position:absolute;left:544px;top:530px;width:832px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ig .t{position:relative;height:268px;overflow:hidden;animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.ig .t2{animation-delay:.06s}.ig .t3{animation-delay:.12s}.ig .t4{animation-delay:.18s}.ig .t5{animation-delay:.24s}.ig .t6{animation-delay:.3s}
+.ig .t .full{position:absolute;left:0;top:0;width:268px;height:268px;object-fit:cover}
+.ig .t .rhalf{position:absolute;left:134px;top:0;width:134px;height:268px;object-fit:cover}
+.ig .t .sm{position:absolute;left:12px;top:12px;width:56px;height:56px;object-fit:contain}
+.ig .t .big{position:absolute;left:34px;top:34px;width:200px;height:200px;object-fit:contain;opacity:.2}
+.ig .t .cap{position:absolute;left:0;width:268px;margin:0;text-align:center}
+.ig .c-cream{background:#f6eed8}
+.ig .c-esp{background:var(--espresso)}
+.ig .c-amb{background:var(--burnt-amber)}
+.ig .c-hon{background:var(--honey-orange)}
+.ig .k1{top:98px;font-family:var(--display);font-weight:500;font-size:56px;line-height:1;color:var(--espresso)}
+.ig .k2{top:168px;font-family:var(--sans);font-size:24px;color:var(--espresso)}
+.ig .box{position:absolute;left:14px;top:74px;width:240px;border:2px solid var(--cream);display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ig .box p{margin:0;padding:8px 0;font-family:var(--sans);font-size:24px;text-align:center;color:var(--cream)}
+.ig .box .wide{grid-column:span 2;border-top:2px solid var(--cream)}
+.ig .box .l{border-right:2px solid var(--cream)}
+.ig .left{position:absolute;left:14px;bottom:18px;width:120px;margin:0;font-family:var(--display);font-weight:500;font-size:40px;line-height:1.02}
+.ig .ctr{top:84px;padding:0 20px;box-sizing:border-box;font-family:var(--display);font-weight:500;font-size:44px;line-height:1.05;color:var(--cream)}
+.ig .jar{position:absolute;left:54px;top:40px;width:160px;height:190px;object-fit:contain}
+
+/* Photo band + pattern */
+section.band{padding:0;background:var(--cream);position:relative}
+.band .top{position:absolute;left:0;top:0;width:1920px;height:540px;object-fit:cover}
+.band .bot{position:absolute;left:0;top:540px;width:1920px;height:540px;object-fit:cover}
+.band .lg{position:absolute;left:750px;top:160px;width:420px;height:211px;object-fit:contain;animation:fadein 1.2s ease-out .3s both}
+.ig .t .tphoto{position:absolute;left:14px;top:14px;width:240px;height:172px;object-fit:cover;object-position:center 30%}
+.ig .band{top:204px;font-family:var(--display);font-weight:500;font-size:40px;line-height:1;color:var(--cream)}
+.ig .t .smr{position:absolute;left:212px;top:2px;width:54px;height:54px;object-fit:contain}
+
+/* Option 02 — the sun */
+section.o2 .corner{color:var(--sun-navy)}
+section.divider.o2{background:var(--sun-cream)}
+.divider.o2 h2{color:var(--sun-navy)}
+.divider.o2 .bee{right:-300px;width:760px;height:750px;margin-top:-375px;opacity:.08;transform:rotate(-8deg);animation:sunin 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes sunin{from{opacity:0;transform:rotate(-30deg) translateX(80px)}to{opacity:.08;transform:rotate(-8deg)}}
+section.lockups.o2{background:var(--sun-cream)}
+.lockups.o2 .tile{background:#efe3cb}
+.lockups.o2 .tile.dark{background:var(--sun-navy)}
+.lockups.o2 .tile img{height:260px}
+.lockups.o2 .tile .cap{color:var(--sun-navy)}
+.lockups.o2 .tile.dark .cap{color:var(--sun-cream)}
+.swatches .c-scream{background:var(--sun-cream)}
+.swatches .c-syellow{background:var(--sun-yellow);animation-delay:.08s}
+.swatches .c-samber{background:var(--sun-amber);animation-delay:.16s}
+.swatches .c-navy{background:var(--sun-navy);animation-delay:.24s}
+.swatches .c-scream h3,.swatches .c-scream .v,.swatches .c-syellow h3,.swatches .c-syellow .v,.swatches .c-samber h3,.swatches .c-samber .v{color:var(--sun-navy)}
+.swatches .c-navy h3,.swatches .c-navy .v{color:var(--sun-cream)}
+section.sketch.o2{background:var(--sun-cream)}
+.sketch.o2 .copy{color:var(--sun-navy)}
+.mock.o2 .half2{background:var(--sun-cream)}
+.mock .arc{position:absolute;left:0;top:0;width:960px;height:1080px;overflow:visible;animation:fadein 1.2s ease-out .5s both}
+.mock .arc text{font-family:var(--sans);font-weight:500;font-size:26px;letter-spacing:.22em;fill:var(--sun-cream)}
+.mock .sunlet{position:absolute;left:764px;top:500px;width:56px;height:56px;object-fit:contain;transform:rotate(12deg);opacity:.95;animation:fadein 1.2s ease-out .9s both}
+.mock.o2 .rsun{position:absolute;left:310px;top:-4px;width:340px;height:336px;object-fit:contain;animation:fadein 1.4s ease-out .2s both}
+.mock.o2 .arch{position:absolute;left:220px;top:164px;width:520px;height:568px;object-fit:cover;object-position:60% 50%;border-radius:260px 260px 0 0;animation:rise 1s cubic-bezier(.2,.7,.2,1) .3s both}
+.mock.o2 .col2{position:absolute;left:120px;top:772px;width:720px;text-align:center;animation:rise 1s cubic-bezier(.2,.7,.2,1) .5s both}
+.mock.o2 .eyebrow,.mock.o2 .head,.mock.o2 .body{color:var(--sun-navy)}
+.mock.o2 .half2 h2{color:var(--sun-navy)}
+.mock.o2 .half2 .p{color:var(--sun-navy)}
+.mock.o2 .half2 .logo{left:96px;top:72px;width:200px;height:238px}
+.mock.o2 .half2 .ps1{left:690px;top:-130px;width:470px;height:464px;transform:rotate(14deg)}
+.mock.o2 .lock p{text-shadow:0 2px 14px rgba(20,30,50,.45)}
+.mock.o2 .lock .lat{filter:drop-shadow(0 2px 14px rgba(20,30,50,.45))}
+.mock.o2 .lock .lat{height:150px;top:88px}
+.mock.o2 .lock .slg{top:250px}
+.mock.o2 .s1,.mock.o2 .s2{opacity:.22}
+.mock.o2 .half2 .ps1{opacity:.4}
+
+/* Option 02 social, pattern, thank you */
+section.ig.o2{background:var(--sun-cream)}
+.ig.o2 .av{border-color:#e2d3b6;background:var(--sun-cream)}
+.ig.o2 .av img{width:120px;height:120px}
+.ig.o2 .nm,.ig.o2 .st,.ig.o2 .bio,.ig.o2 .hl .h p,.ig.o2 .tab,.ig.o2 .btn{color:var(--sun-navy)}
+.ig.o2 .btn{border-color:var(--sun-navy)}
+.ig.o2 .hl .c{box-shadow:0 0 0 4px var(--sun-cream),0 0 0 6px #d8c9ab}
+.ig.o2 .hl .c img{width:56px;height:56px}
+.ig.o2 .rule{background:#d8c9ab}
+.ig .c-scr{background:#efe3cb}
+.ig .c-nav{background:var(--sun-navy)}
+.ig .c-sam{background:var(--sun-amber)}
+.ig .c-syl{background:var(--sun-yellow)}
+.ig.o2 .k1,.ig.o2 .k2{color:var(--sun-navy)}
+.ig.o2 .t .big{opacity:.1}
+.ig.o2 .band{color:var(--sun-cream)}
+.ig.o2 .ctr{color:var(--sun-navy)}
+.ig .t .archp{position:absolute;left:69px;top:40px;width:130px;height:200px;object-fit:cover;border-radius:65px 65px 0 0}
+.band.o2 .top{object-position:center 30%}
+.band.o2 .lg{left:810px;top:72px;width:300px;height:340px}
+.cover.thanks h1{letter-spacing:.06em}
+.cover.thanks .title{top:450px}
+.cover.thanks .rise{animation-delay:.4s}
+.cover.thanks .corner{animation-delay:.8s}
+.ig.o2 .band{font-size:34px;top:208px;white-space:nowrap}
+
+/* smaller text in layouts and social */
+.mock .eyebrow{font-size:20px}
+.mock .head{font-size:54px}
+.mock .body{font-size:20px}
+.mock .lock .lbl{font-size:20px}
+.mock .lock .stk{font-size:20px}
+.mock .lock .slg{font-size:38px}
+.mock .half2 h2{font-size:60px}
+.mock .half2 .p{font-size:22px}
+.mock .arc text{font-size:22px}
+.ig .nm{font-size:44px}
+.ig .btn{font-size:20px}
+.ig .st,.ig .bio,.ig .hl .h p,.ig .tab{font-size:20px}
+.ig .k1{font-size:46px}
+.ig .k2,.ig .box p{font-size:20px}
+.ig .left{font-size:34px}
+.ig .ctr{font-size:38px}
+.ig .band{font-size:34px}
+.ig.o2 .band{font-size:28px}
+/* smaller text, round 2 */
+.divider h2{font-size:150px}
+.divider .corner{font-size:20px}
+.ig .nm{font-size:38px}
+.ig .btn{font-size:18px}
+.ig .st,.ig .bio,.ig .hl .h p,.ig .tab{font-size:18px}
+.ig .k1{font-size:40px}
+.ig .k2,.ig .box p{font-size:18px}
+.ig .left{font-size:30px}
+.ig .ctr{font-size:32px}
+.ig .band{font-size:30px}
+.ig.o2 .band{font-size:24px}
+
+</style></head><body>
+<div id="stage">
+<section id="cover" class="cover" data-transition="fade">
+<video class="bg" style="left:1px" poster="assets/790eba95b8.jpg" src="assets/bb2e7d1d01.mp4" muted loop playsinline preload="auto"></video>
+<div class="title">
+<p class="line rise">Logo Options</p>
+<h1 class="rise rise2">Vawagra</h1>
+<p class="line rise rise3">Presentation</p>
+</div>
+<p class="corner tl">All Rights Reserved</p>
+<p class="corner tr">Version 01</p>
+<p class="corner bl url">vawagrahoney.sa</p>
+<p class="corner br">2026</p>
+</section>
+
+<section id="opt1" class="divider" data-transition="fade">
+<img class="bee" src="assets/a5ab967097.png" alt="">
+<div class="txt">
+<h2>Option 01</h2>
+</div>
+<p class="corner tl">Logo Direction</p>
+<p class="corner bl">The Engraved Bee</p>
+</section>
+
+<section id="opt1-sketches" class="sketch" data-transition="fade">
+<img class="pic" src="assets/4871df4fbf.png" alt="Pencil sketches of the Vawagra wordmarks and the engraved bee on layered tracing paper">
+<p class="copy">An apothecary-inspired identity: a high-contrast wordmark with a long kashida in Arabic and a soft lowercase serif in Latin, sealed by a finely engraved bee.</p>
+<p class="corner tc">Sketches</p>
+</section>
+
+<section id="opt1-anim" class="film" data-transition="fade">
+<video class="vid" poster="assets/abff154b97.jpg" src="assets/ea4a3eb6bb.mp4" muted loop playsinline preload="auto"></video>
+</section>
+
+<section id="opt1-lockups" class="lockups" data-transition="fade">
+<p class="corner tc">Logo Lockups</p>
+<div class="grid">
+<div class="tile"><img src="assets/f5b604c54b.png" alt="Arabic wordmark"><p class="cap">Arabic</p></div>
+<div class="tile t2"><img src="assets/6db5f0cd22.png" alt="Latin wordmark"><p class="cap">Latin</p></div>
+<div class="tile t3"><img src="assets/724dffd0a6.png" alt="Bilingual wordmark"><p class="cap">Bilingual</p></div>
+<div class="tile t4"><img src="assets/6e1149cbda.png" alt="Arabic wordmark with the bee seal"><p class="cap">Arabic · Seal</p></div>
+<div class="tile t5"><img src="assets/76d689f553.png" alt="Latin wordmark with the bee seal"><p class="cap">Latin · Seal</p></div>
+<div class="tile t6"><img src="assets/4db5a3c474.png" alt="Bilingual wordmark with the bee seal"><p class="cap">Bilingual · Seal</p></div>
+</div>
+</section>
+
+<section id="opt1-colours" class="swatches" data-transition="fade">
+<div class="cols">
+<div class="col c-cream"><h3>Cream</h3><p class="v">#FBF5E4</p><p class="v">RGB 251 245 228</p></div>
+<div class="col c-mist"><h3>Mist</h3><p class="v">#E0EBEC</p><p class="v">RGB 224 235 236</p></div>
+<div class="col c-orange"><h3>Honey</h3><p class="v">#EE7E2E</p><p class="v">RGB 238 126 46</p></div>
+<div class="col c-amber"><h3>Amber</h3><p class="v">#AC5C1C</p><p class="v">RGB 172 92 28</p></div>
+<div class="col c-espresso"><h3>Espresso</h3><p class="v">#3B271F</p><p class="v">RGB 59 39 31</p></div>
+</div>
+</section>
+
+<section id="opt1-mockup" class="mock" data-transition="fade">
+<img class="hero" src="assets/947488895f.jpg" alt="The Vawagra jar with the new Option 01 label, honey pouring from a dipper">
+<img class="photo" src="assets/f220da1efe.jpg" alt="Beekeeper at the hives">
+<img class="seal" src="assets/9886ce12dd.png" alt="Vawagra bee seal">
+<div class="txt">
+<p class="eyebrow">From Kashmiri Sidr</p>
+<h2 class="head">A Spoon a Day</h2>
+<p class="body">Pure sidr honey, blended in small batches for your daily ritual.</p>
+</div>
+</section>
+
+<section id="opt1-mockup2" class="mock" data-transition="fade">
+<div class="half">
+<img class="hero" src="assets/eb4fecff63.jpg" alt="Toast with honey on a gold-rimmed plate, warm film-toned light">
+<div class="s1"><img src="assets/522b57343c.png" alt=""></div>
+<div class="s2"><img src="assets/522b57343c.png" alt=""></div>
+<div class="lock">
+<p class="lbl">From Kashmiri Sidr</p>
+<p class="stk">Made by bees<br>Blended with care<br>Enjoyed every day</p>
+<img class="lat" src="assets/d7bb0aa1c1.png" alt="vawagra wordmark in cream">
+<p class="slg">Every day, full of life</p>
+</div>
+</div>
+<div class="half2">
+<img class="ps1" src="assets/36dad8d15e.png" alt="" style="left:714px">
+<img class="logo" src="assets/724dffd0a6.png" alt="Vawagra full logo, Arabic and Latin">
+<div class="col">
+<h2>For Him &amp; For Her</h2>
+<p class="p">One blend made for women and men alike: a daily spoon to share at the same table, every morning, as part of a balanced routine.</p>
+</div>
+<p class="corner br url" style="text-align:center">vawagrahoney.sa</p>
+</div>
+</section>
+
+<section id="opt1-social" class="ig" data-transition="fade">
+<div class="av"><img src="assets/36dad8d15e.png" alt="Vawagra seal as the profile picture"></div>
+<p class="nm">vawagrahoney</p>
+<p class="btn">Follow</p>
+<p class="st"><b>24</b> posts&#160;&#160;&#160; <b>1,240</b> followers&#160;&#160;&#160; <b>312</b> following</p>
+<p class="bio"><b>Vawagra Honey</b><br>Kashmiri sidr honey blends · Riyadh<br>vawagrahoney.sa</p>
+<div class="hl">
+<div class="h"><div class="c" style="background:#ee7e2e"><img src="assets/522b57343c.png" alt=""></div><p>Honey</p></div>
+<div class="h"><div class="c" style="background:#ac5c1c"><img src="assets/522b57343c.png" alt=""></div><p>Ritual</p></div>
+<div class="h"><div class="c" style="background:#3b271f"><img src="assets/522b57343c.png" alt=""></div><p>Origin</p></div>
+<div class="h"><div class="c" style="background:#e0ebec"><img src="assets/36dad8d15e.png" alt=""></div><p>Store</p></div>
+</div>
+<div class="rule"></div>
+<p class="tab">POSTS</p>
+<div class="grid">
+<div class="t c-cream"><img class="sm" src="assets/36dad8d15e.png" alt=""><img class="big" src="assets/a5ab967097.png" alt=""><p class="cap k1">HONEY</p><p class="cap k2">From Kashmiri Sidr</p></div>
+<div class="t t2"><img class="full" src="assets/3b054a751a.jpg" alt="Honey pouring, duotone"><div class="box"><p class="l">250 g</p><p>Sidr</p><p class="wide">vawagrahoney.sa</p></div></div>
+<div class="t t3 c-esp"><img class="tphoto" src="assets/f220da1efe.jpg" alt="Beekeeper"><p class="cap band">Full of life</p><img class="smr" src="assets/522b57343c.png" alt=""></div>
+<div class="t t4 c-amb"><img class="sm" src="assets/522b57343c.png" alt=""><p class="cap ctr">For Him &amp;<br>For Her</p></div>
+<div class="t t5 c-cream"><img class="sm" src="assets/36dad8d15e.png" alt=""><img class="jar" src="assets/83f92145b8.png" alt="Vawagra jar"></div>
+<div class="t t6 c-hon"><img class="rhalf" src="assets/eb4fecff63.jpg" alt="Toast with honey"><p class="left" style="color:#3b271f">A Spoon a Day</p></div>
+</div>
+</section>
+
+<section id="opt1-pattern" class="band" data-transition="fade">
+<img class="top" src="assets/7c9dbfd033.jpg" alt="Beekeeper lifting a honeycomb frame with bees, warm film tone">
+<img class="lg" src="assets/224edcd2ed.png" alt="Vawagra full logo in cream">
+<img class="bot" src="assets/788631961d.jpg" alt="Pattern of the Vawagra bee seal on cream">
+</section>
+
+<section id="opt2" class="divider o2" data-transition="fade">
+<img class="bee" src="assets/9758e7e1f8.png" alt="">
+<div class="txt">
+<h2>Option 02</h2>
+</div>
+<p class="corner tl">Logo Direction</p>
+<p class="corner bl">The Sun</p>
+</section>
+
+<section id="opt2-sketches" class="sketch o2" data-transition="fade">
+<img class="pic" src="assets/cda5edb8da.png" alt="Pencil sketches of the sun mark, the V turning into the sun, and both wordmarks on tracing paper">
+<p class="copy">A brighter, everyday direction: the V of Vawagra opens into a rising sun, set above a calm serif wordmark in Arabic and Latin. Sunshine in every spoon.</p>
+<p class="corner tc">Sketches</p>
+</section>
+
+<section id="opt2-anim" class="film" data-transition="fade">
+<video class="vid" poster="assets/854040e510.jpg" src="assets/92c8c47d16.mp4" muted loop playsinline preload="auto"></video>
+</section>
+
+<section id="opt2-lockups" class="lockups o2" data-transition="fade">
+<p class="corner tc">Logo Lockups</p>
+<div class="grid">
+<div class="tile"><img src="assets/cab57a1eef.png" alt="Latin lockup with the sun and slogan"><p class="cap">Latin</p></div>
+<div class="tile t2"><img src="assets/0c86f5ce65.png" alt="Arabic lockup with the sun and slogan"><p class="cap">Arabic</p></div>
+<div class="tile t3"><img src="assets/842e4ce171.png" alt="Bilingual lockup with the sun and slogan"><p class="cap">Bilingual</p></div>
+<div class="tile dark t4"><img src="assets/39820a0e06.png" alt="Latin lockup reversed on navy"><p class="cap">Latin · Reverse</p></div>
+<div class="tile dark t5"><img src="assets/0d33e8d5cc.png" alt="Arabic lockup reversed on navy"><p class="cap">Arabic · Reverse</p></div>
+<div class="tile dark t6"><img src="assets/3664038b95.png" alt="Bilingual lockup reversed on navy"><p class="cap">Bilingual · Reverse</p></div>
+</div>
+</section>
+
+<section id="opt2-colours" class="swatches o2" data-transition="fade">
+<div class="cols">
+<div class="col c-scream"><h3>Sun Cream</h3><p class="v">#F5ECDA</p><p class="v">RGB 245 236 218</p></div>
+<div class="col c-syellow"><h3>Sun Yellow</h3><p class="v">#F6C343</p><p class="v">RGB 246 195 67</p></div>
+<div class="col c-samber"><h3>Sun Amber</h3><p class="v">#D9822B</p><p class="v">RGB 217 130 43</p></div>
+<div class="col c-navy"><h3>Navy</h3><p class="v">#1F2F4A</p><p class="v">RGB 31 47 74</p></div>
+</div>
+</section>
+
+<section id="opt2-mockup" class="mock o2" data-transition="fade">
+<div class="half">
+<img class="hero" src="assets/5491093765.jpg" alt="Hands hold the Vawagra jar with the new Option 02 label against a blue sky, honey dripping from a spoon">
+<svg class="arc" viewBox="0 0 960 1080" aria-hidden="true">
+<defs><path id="o2arc" d="M128,760 A330,330 0 0 1 788,760"></path></defs>
+<text><textPath href="#o2arc" startOffset="492" text-anchor="end">SUNSHINE IN</textPath></text>
+<text><textPath href="#o2arc" startOffset="548">EVERY SPOON.</textPath></text>
+</svg>
+<img class="sunlet" src="assets/ecf1de22ee.png" alt="">
+</div>
+<div class="half2">
+<img src="assets/29bcfa08e9.png" alt="" style="position:absolute;width:340px;height:336px;object-fit:contain;opacity:.4;transform:translate(0, -4px);top:32px;left:308px">
+<img class="arch" src="assets/38c70d4ed4.jpg" alt="Morning table in golden light: the Vawagra jar, honey toast and a glass of tea">
+<div class="col2">
+<p class="eyebrow">Start Here</p>
+<h2 class="head">Golden Mornings</h2>
+<p class="body">One spoon of Kashmiri sidr honey to open the day: warm, simple and full of light.</p>
+</div>
+</div>
+</section>
+
+<section id="opt2-mockup2" class="mock o2" data-transition="fade">
+<div class="half">
+<img class="hero" src="assets/2bda3f0e6f.jpg" alt="Honey toast on a cream plate, on navy linen in low morning sun">
+<div class="s1"><img src="assets/ecf1de22ee.png" alt=""></div>
+<div class="s2"><img src="assets/ecf1de22ee.png" alt=""></div>
+<div class="lock">
+<p class="lbl">From Kashmiri Sidr</p>
+<p class="stk">Start here<br>Golden mornings<br>Every day</p>
+<img class="lat" src="assets/224219c0db.png" alt="Vawagra wordmark in cream">
+<p class="slg">Sunshine in every spoon</p>
+</div>
+</div>
+<div class="half2">
+<img class="ps1" src="assets/29bcfa08e9.png" alt="">
+<img class="logo" src="assets/a93f7e36fd.png" alt="Vawagra full logo with the sun, Arabic and Latin">
+<div class="col">
+<h2>For Him &amp; For Her</h2>
+<p class="p">One blend made for women and men alike: a daily spoon to share at the same table, every morning, as part of a balanced routine.</p>
+</div>
+<p class="corner br url" style="text-align:center">vawagrahoney.sa</p>
+</div>
+</section>
+
+<section id="opt2-social" class="ig o2" data-transition="fade">
+<div class="av"><img src="assets/9758e7e1f8.png" alt="Vawagra sun as the profile picture"></div>
+<p class="nm">vawagrahoney</p>
+<p class="btn">Follow</p>
+<p class="st"><b>24</b> posts&#160;&#160;&#160; <b>1,240</b> followers&#160;&#160;&#160; <b>312</b> following</p>
+<p class="bio"><b>Vawagra Honey</b><br>Kashmiri sidr honey blends · Riyadh<br>vawagrahoney.sa</p>
+<div class="hl">
+<div class="h"><div class="c" style="background:#1f2f4a"><img src="assets/ecf1de22ee.png" alt=""></div><p>Honey</p></div>
+<div class="h"><div class="c" style="background:#d9822b"><img src="assets/ecf1de22ee.png" alt=""></div><p>Mornings</p></div>
+<div class="h"><div class="c" style="background:#f6c343"><img src="assets/9758e7e1f8.png" alt=""></div><p>Origin</p></div>
+<div class="h"><div class="c" style="background:#efe3cb"><img src="assets/9758e7e1f8.png" alt=""></div><p>Store</p></div>
+</div>
+<div class="rule"></div>
+<p class="tab">POSTS</p>
+<div class="grid">
+<div class="t c-scr"><img class="sm" src="assets/9758e7e1f8.png" alt=""><img class="big" src="assets/9758e7e1f8.png" alt=""><p class="cap k1">HONEY</p><p class="cap k2">From Kashmiri Sidr</p></div>
+<div class="t t2"><img class="full" src="assets/1e68b29271.jpg" alt="Honey pouring, navy and yellow duotone"><div class="box"><p class="l">250 g</p><p>Sidr</p><p class="wide">vawagrahoney.sa</p></div></div>
+<div class="t t3 c-nav"><img class="tphoto" src="assets/5491093765.jpg" alt="The jar held up to the sky" style="object-position:center 55%"><p class="cap band">Golden mornings</p><img class="smr" src="assets/29bcfa08e9.png" alt=""></div>
+<div class="t t4 c-sam"><img class="sm" src="assets/ecf1de22ee.png" alt=""><p class="cap ctr">For Him &amp;<br>For Her</p></div>
+<div class="t t5 c-scr"><img class="sm" src="assets/9758e7e1f8.png" alt=""><img class="archp" src="assets/38c70d4ed4.jpg" alt="The jar at breakfast"></div>
+<div class="t t6 c-syl"><img class="rhalf" src="assets/2bda3f0e6f.jpg" alt="Honey toast"><p class="left" style="color:#1f2f4a">Start Here</p></div>
+</div>
+</section>
+
+<section id="opt2-pattern" class="band o2" data-transition="fade">
+<img class="top" src="assets/7f1c7dbb7b.jpg" alt="Sunrise over a sidr orchard with a row of beehives">
+<img class="lg" src="assets/3664038b95.png" alt="Vawagra full logo in cream with a yellow sun">
+<img class="bot" src="assets/e8daf5ae9d.jpg" alt="Pattern of the Vawagra sun in yellow and cream on navy">
+</section>
+
+<section id="thanks" class="cover thanks" data-transition="fade">
+<video class="bg" style="left:1px" poster="assets/790eba95b8.jpg" src="assets/bb2e7d1d01.mp4" muted loop playsinline preload="auto"></video>
+<div class="title">
+<h1 class="rise">Thank You</h1>
+</div>
+<p class="corner tl">All Rights Reserved</p>
+<p class="corner tr">Version 01</p>
+<p class="corner bl url">vawagrahoney.sa</p>
+<p class="corner br">2026</p>
+</section>
+
+</div>
+<div id="hitl"></div><div id="hitr"></div>
+<div id="ui"><button id="pv" aria-label="Previous">&#8592;</button><span id="ct"></span><button id="nx" aria-label="Next">&#8594;</button><button id="fs" aria-label="Full screen">&#x26F6;</button></div>
+<script>
+const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>{const on=j===i;s.classList.toggle('on',on);s.querySelectorAll('video').forEach(v=>{if(on){v.currentTime=0;v.play().catch(()=>{})}else v.pause()})});document.getElementById('ct').textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);fit();
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(i+1)}if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1);if(e.key==='f')toggleFs()});
+hitr.onclick=nx.onclick=()=>go(i+1);hitl.onclick=pv.onclick=()=>go(i-1);
+function toggleFs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}fs.onclick=toggleFs;
+let tx=null;addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40)go(i+(d<0?1:-1));tx=null});
+go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>
